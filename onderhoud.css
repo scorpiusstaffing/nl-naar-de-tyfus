@@ -1,0 +1,9 @@
+*{box-sizing:border-box;margin:0}
+body{background:#1b1b1a;color:#f4f1e8;min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:24px 20px;font:400 18px/1.6 "Red Hat Text",system-ui,sans-serif}
+main{width:min(620px,100%);text-align:center}
+.beeld{position:relative;background:#0c0c0b;border-radius:34px/40px;padding:12px;overflow:hidden}
+svg{display:block;width:100%;border-radius:26px/32px}
+.beeld::after{content:"";position:absolute;inset:12px;border-radius:26px/32px;background:repeating-linear-gradient(0deg,rgba(0,0,0,.16) 0 1px,transparent 1px 4px),radial-gradient(ellipse at center,transparent 55%,rgba(0,0,0,.55))}
+text{font:900 29px "Red Hat Display",system-ui,sans-serif;fill:#1b1b1a}
+h1{font:900 clamp(32px,7vw,54px)/1.05 "Red Hat Display",system-ui,sans-serif;letter-spacing:-.03em;color:#ffcd1c;margin:34px 0 12px;text-wrap:balance}
+p{color:#cfccc1;max-width:44ch;margin-inline:auto}
